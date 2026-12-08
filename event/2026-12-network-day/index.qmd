@@ -94,21 +94,32 @@ createButton(
 )
 ```
 
-## Extraire et analyser les compétences numériques dans les offres d’emploi grâce au NLP (Dares - Service statistique ministériel du Ministère du Travail et de l’Emploi & Insee - DEE)
-{{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.mp4 >}}
+## De l'idée au service public : plongée dans ["Qu'en dit la Cour?"](https://www.ccomptes.fr/fr/actualites/quen-dit-la-cour-une-nouvelle-porte-dentree-vers-nos-travaux) (Cour des comptes)
 
-```{ojs}
+<!-- {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.mp4 >}} -->
+
+<!-- ```{ojs}
 createButton(
   "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.pdf",
   "Télécharger les slides"
 )
+``` -->
+
+
+## L'IA, un bon correcteur de dictée ? (Insee et Depp)
+
+<!-- {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/3_Dinum_datagouv.mp4 >}} -->
+
+```{=html}
+<iframe class="slide-deck" src="https://inseefrlab.github.io/evaluation_dictee/slides/presentation-projet.html#/title-slide" width="100%" height="500px"></iframe>
 ```
 
-
-## Quelles évolutions récentes et à venir sur [data.gouv](https://www.data.gouv.fr/) (Dinum)
-{{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/3_Dinum_datagouv.mp4 >}}
-
-Présentation disponible sur [Figma](https://www.figma.com/deck/bGTGzYw9ZDrLGzbOzJbwJp/D%C3%89MO-INSEE-1-DECEMBRE?node-id=4-3555&viewport=-145%2C-74%2C0.69&t=wS4mpPXywS1FgL52-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1){target="_blank"}
+```{ojs}
+createButton(
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_3_ia_dictee.pdf,
+  "Télécharger les slides"
+)
+```
 
 ## Automatisation des [Infos rapides Justice](https://www.justice.gouv.fr/documentation/etudes-et-statistiques?categories%5B%5D=394&items_per_page=10) grâce au package R `chartegraphique.sser` (SSER - SSM Justice)
 {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/4_SSER_autoIRJ.mp4 >}}
