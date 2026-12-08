@@ -121,21 +121,25 @@ createButton(
 )
 ```
 
-## Automatisation des [Infos rapides Justice](https://www.justice.gouv.fr/documentation/etudes-et-statistiques?categories%5B%5D=394&items_per_page=10) grâce au package R `chartegraphique.sser` (SSER - SSM Justice)
-{{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/4_SSER_autoIRJ.mp4 >}}
+## Atelier de partage: le *vibecoding* - benchmark sur les tools et opencode sur SSPCloud (Insee)
 
-Le papier a été publié lors des [journées de méthodologie statistique 2025](https://journees-methodologie-statistique.insee.net/automatisation-de-la-production-des-infos-rapides-justice-a-la-charte-graphique-du-sser-au-format-pdf-a-laide-dun-outil-combinant-rmarkdown-et-pagedown/).
+<!-- {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/4_SSER_autoIRJ.mp4 >}} -->
+
+
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/opencode-onyxia/#/title-slide"></iframe></div>
+
 
 ```{ojs}
 createButton(
-  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/4_SSER_autoIRJ.pdf",
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_4_agent_harnais_insee.pdf",
   "Télécharger les slides"
 )
 ```
 
-## Le package torchTextClassifiers, un cadre unifié pour la classification de texte basé sur PyTorch et PyTorch Lightning (Insee - SSPLab)
-{{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.mp4 >}}
+##  COMPARIA : une cartographie des conversation du comparateur (PEReN)
 
+<!-- {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.mp4 >}} -->
+<!-- 
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/"></iframe></div>
 
 
@@ -144,12 +148,11 @@ createButton(
   "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.pdf",
   "Télécharger les slides"
 )
-```
+``` -->
 
 
-## Le portail <https://data.ina.fr/>, produire des indicateurs de suivi des médias grâce à l'IA
+## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee) 
 
-_Cf._ le portail <https://data.ina.fr/>
 
 
 ```{ojs}
