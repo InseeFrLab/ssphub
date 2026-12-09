@@ -1435,18 +1435,11 @@
     "text": "Le SSM Agriculture a mené un PoC pour que des LLM génèrent des commentaires sur l’évolution d’indicateurs agricoles à partir de graphiques. Si l’approche semblait prometteuse pour produire un premier jet que les analystes pourraient ensuite affiner, un premier point d’étape a mis en évidence des limites importantes (erreurs fréquentes sur les valeurs numériques, inversions de tendances, comparaisons incorrectes entre territoires …).\nDans le cadre d’un travail de recherche, un étudiant de l’Ecole polytechnique a travaillé à rendre plus robuste cette expérimentation sous la supervision d’une chercheuse de l’INRIA. Il a ainsi mis en place un cadre d’analyse pour quantifier les erreurs et proposé des améliorations pour répondre aux défauts identifiés.\nIls nous présenteront ainsi leurs travaux le mardi 14 avril à 14h, en visio et en présentiel à l’Insee (en salle 4C-458). La présentation devrait durer 30 minutes. Tout le monde est le bienvenu !\nSi vous voulez l’ajouter dans votre agenda, voici une invitation agenda."
   },
   {
-    "objectID": "event/2026-12-network-day/index.html",
-    "href": "event/2026-12-network-day/index.html",
-    "title": "Quatrième journée du SSPHub",
-    "section": "",
-    "text": "Les inscriptions sont fermées. Possibilité de participer en présentiel et en ligne."
-  },
-  {
     "objectID": "event/2026-12-network-day/index.html#générer-de-la-donnée-synthétique-textuelle-pour-la-codification-automatique-insee",
     "href": "event/2026-12-network-day/index.html#générer-de-la-donnée-synthétique-textuelle-pour-la-codification-automatique-insee",
     "title": "Quatrième journée du SSPHub",
     "section": "Générer de la donnée synthétique textuelle pour la codification automatique (Insee)",
-    "text": "Générer de la donnée synthétique textuelle pour la codification automatique (Insee)\n\n\n\n\n\n\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_1_generation_données_synthetiques.pdf\",\n  \"Télécharger les slides\"\n)"
+    "text": "Générer de la donnée synthétique textuelle pour la codification automatique (Insee)\n\n\n\n\n\n\nSource : https://mateomorin.github.io/Code2Text-presentation/slides/\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_1_generation_données_synthetiques.pdf\",\n  \"Télécharger les slides\"\n)"
   },
   {
     "objectID": "event/2026-12-network-day/index.html#de-lidée-au-service-public-plongée-dans-quen-dit-la-cour-cour-des-comptes",
@@ -1460,14 +1453,14 @@
     "href": "event/2026-12-network-day/index.html#lia-un-bon-correcteur-de-dictée-insee-et-depp",
     "title": "Quatrième journée du SSPHub",
     "section": "L’IA, un bon correcteur de dictée ? (Insee et Depp)",
-    "text": "L’IA, un bon correcteur de dictée ? (Insee et Depp)\n\n\n\n\n\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_3_ia_dictee.pdf\",\n  \"Télécharger les slides\"\n)"
+    "text": "L’IA, un bon correcteur de dictée ? (Insee et Depp)\n\n\n\n\n\n\nSource : https://inseefrlab.github.io/evaluation_dictee/slides/presentation-projet.html\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_3_ia_dictee.pdf\",\n  \"Télécharger les slides\"\n)"
   },
   {
     "objectID": "event/2026-12-network-day/index.html#atelier-de-partage-le-vibecoding---benchmark-sur-les-tools-et-opencode-sur-sspcloud-insee",
     "href": "event/2026-12-network-day/index.html#atelier-de-partage-le-vibecoding---benchmark-sur-les-tools-et-opencode-sur-sspcloud-insee",
     "title": "Quatrième journée du SSPHub",
     "section": "Atelier de partage: le vibecoding - benchmark sur les tools et opencode sur SSPCloud (Insee)",
-    "text": "Atelier de partage: le vibecoding - benchmark sur les tools et opencode sur SSPCloud (Insee)\n\n\n\n\n\n\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_4_agent_harnais_insee.pdf\",\n  \"Télécharger les slides\"\n)"
+    "text": "Atelier de partage: le vibecoding - benchmark sur les tools et opencode sur SSPCloud (Insee)\n\n\n\n\n\n\nSource : https://inseefrlab.github.io/opencode-onyxia\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_4_agent_harnais_insee.pdf\",\n  \"Télécharger les slides\"\n)"
   },
   {
     "objectID": "event/2026-12-network-day/index.html#comparia-une-cartographie-des-conversation-du-comparateur-peren",
@@ -1481,7 +1474,7 @@
     "href": "event/2026-12-network-day/index.html#le-data-engineer-en-conditions-réelles-dompter-un-pipeline-de-production-statistique-insee",
     "title": "Quatrième journée du SSPHub",
     "section": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)",
-    "text": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)\n//| echo: false\nfunction createButton(slides, message=\"Télécharger les slides\"){\n  const button = html`\n  &lt;p class=\"text-center\"&gt;\n    &lt;a class=\"btn btn-primary btn-lg cv-download\" href=\"${slides}\" target=\"_blank\"&gt;\n      &lt;i class=\"fa-solid fa-file-arrow-down\"&gt;&lt;/i&gt;&ensp;${message}\n    &lt;/a&gt;\n  &lt;/p&gt;`\n  return button\n}\n````\n\n\n\n\n\n\n\nImportantOJS Syntax Error (line 141, column 4)Unexpected token\n\n\n\n\n\n\n\n:::::"
+    "text": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)\n\n\n\n\n\nSource : https://linogaliana.github.io/ssphub-prez-journee-2026/\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf\",\n  \"Télécharger les slides\"\n)\n\n\n\n\n\n\n\nfunction createButton(slides, message=\"Télécharger les slides\"){\n  const button = html`\n  &lt;p class=\"text-center\"&gt;\n    &lt;a class=\"btn btn-primary btn-lg cv-download\" href=\"${slides}\" target=\"_blank\"&gt;\n      &lt;i class=\"fa-solid fa-file-arrow-down\"&gt;&lt;/i&gt;&ensp;${message}\n    &lt;/a&gt;\n  &lt;/p&gt;`\n  return button\n}"
   },
   {
     "objectID": "event/presentation-de-gridviz-par-julien-gaffuri/index.html",
