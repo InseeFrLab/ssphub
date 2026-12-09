@@ -27,21 +27,21 @@ listing:
 
 ---
 
-<!-- # Photos de l'événement
+# Photos de l'événement
 
 :::{.column-page}
 
 ::: {layout-ncol=2}
 
-![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/IMG20251201122703_diff.jpg)
+![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/IMG20261207_1_diff.jpg)
 
-![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/IMG20251201122643_diff.jpg)
+![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/IMG20261207_2_diff.jpg)
 
 :::
 
-![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/IMG20251201115612_diff.jpg){width=100%}
+![](https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/IMG20261207_3_diff.jpg){width=100%}
 
-::: -->
+:::
 
 # Inscription
 Les inscriptions sont fermées. Possibilité de participer en présentiel et en ligne.
@@ -85,6 +85,7 @@ createButton(
 
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://mateomorin.github.io/Code2Text-presentation/slides/"></iframe></div>
 
+*Source :* <https://mateomorin.github.io/Code2Text-presentation/slides/>
 
 ```{ojs}
 createButton(
@@ -111,6 +112,8 @@ createButton(
 
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/evaluation_dictee/slides/presentation-projet.html"></iframe></div>
 
+*Source :* <https://inseefrlab.github.io/evaluation_dictee/slides/presentation-projet.html>
+
 ```{ojs}
 createButton(
   "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_3_ia_dictee.pdf",
@@ -125,6 +128,7 @@ createButton(
 
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/opencode-onyxia"></iframe></div>
 
+*Source :* <https://inseefrlab.github.io/opencode-onyxia>
 
 ```{ojs}
 createButton(
@@ -145,12 +149,22 @@ createButton(
   "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.pdf",
   "Télécharger les slides"
 )
-``` -->
+```
+ -->
 
 
 ## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee) 
 
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://linogaliana.github.io/ssphub-prez-journee-2026/#/title-slide"></iframe></div>
 
+*Source :* <https://linogaliana.github.io/ssphub-prez-journee-2026/>
+
+```{ojs}
+createButton(
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf",
+  "Télécharger les slides"
+)
+```
 
 ```{ojs}
 //| echo: false
