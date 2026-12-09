@@ -8,7 +8,7 @@
 
 # Inscription
 
-👉️ Les inscriptions se font [ici](https://www.eventbrite.com/e/billets-3e-journee-du-reseau-des-data-scientists-1664052518879?aff=oddtdtcreator). 👈️ Possibilité de participer en présentiel et en ligne.
+👉️ Les inscriptions sont fermées. 👈️ Possibilité de participer en présentiel et en ligne.
 
 # Agenda
 

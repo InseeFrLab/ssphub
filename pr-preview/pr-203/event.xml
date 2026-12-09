@@ -175,6 +175,11 @@ font-style: inherit;">"Télécharger les slides"</span></span>
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/"></iframe></div>
 
 
+
+:::::{.quarto-ojs-syntax-error}
+
+````{.numberLines .java startFrom="129" syntax-error-position="266" source-offset="9"}
+```deyky
 createButton(
   "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.pdf",
   "Télécharger les slides"
@@ -192,94 +197,48 @@ function createButton(slides, message="Télécharger les slides"){
     &lt;/a&gt;
   &lt;/p&gt;`
   return button
-}
-``` --&gt;
+}</code></pre>
+<p>````</p>
+<div class="cell-output cell-output-error">
+<div class="callout callout-style-default callout-important callout-empty-content callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>OJS Syntax Error (line 141, column 4)Unexpected token
+</div>
+</div>
+<div class="callout-body-container callout-body">
 
-
-# Contact
-
-Pour toute information : [ssphub-contact@insee.fr](mailto:ssphub-contact@insee.fr)
-
-
-
-# Autres événements du réseau
-
-::: {#event-listing}
-:::
-
-
-
-
-:::{#quarto-navigation-envelope .hidden}
-[SSPHub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyLXRpdGxl"}
-
-[SSPHub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXItdGl0bGU="}
-
-[Accueil]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6QWNjdWVpbA=="}
-
-[/index.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZGV4Lmh0bWw="}
-
-[Événements]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6w4l2w6luZW1lbnRz"}
-
-[/event.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2V2ZW50Lmh0bWw="}
-
-[Blog]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6QmxvZw=="}
-
-[/blog.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2Jsb2cuaHRtbA=="}
-
-[Projets]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UHJvamV0cw=="}
-
-[/project.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L3Byb2plY3QuaHRtbA=="}
-
-[Ressources utiles]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UmVzc291cmNlcyB1dGlsZXM="}
-
-[/course.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2NvdXJzZS5odG1s"}
-
-[À propos]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6w4AgcHJvcG9z"}
-
-[Newsletters]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TmV3c2xldHRlcnM="}
-
-[/infolettre/infolettre.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZm9sZXR0cmUvaW5mb2xldHRyZS5odG1s"}
-
-[Présentation du réseau]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UHLDqXNlbnRhdGlvbiBkdSByw6lzZWF1"}
-
-[/about.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2Fib3V0Lmh0bWw="}
-
-[Manifeste du réseau]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TWFuaWZlc3RlIGR1IHLDqXNlYXU="}
-
-[/manifeste.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L21hbmlmZXN0ZS5odG1s"}
-
-[Le SSPCloud]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TGUgU1NQQ2xvdWQ="}
-
-[https://datalab.sspcloud.fr/]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6aHR0cHM6Ly9kYXRhbGFiLnNzcGNsb3VkLmZyLw=="}
-
-[/index.xml]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZGV4LnhtbA=="}
-
-[https://github.com/InseeFrLab/ssphub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6aHR0cHM6Ly9naXRodWIuY29tL0luc2VlRnJMYWIvc3NwaHVi"}
-:::
-
-
-:::{#quarto-listing-pipeline .hidden}
-[$e = mC^2$]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWVuYWJsZS1tYXRoLWlubGluZQ=="}
-
-
-:::{.hidden .quarto-markdown-envelope-contents render-id="cGlwZWxpbmUtbGlzdGluZy1ldmVudC1saXN0aW5n"}
-```{=html}
-&lt;div class="listing-actions-group"&gt;
-    &lt;div class="input-group input-group-sm quarto-listing-filter"&gt;
-      &lt;span class="input-group-text"&gt;&lt;i class="bi bi-search"&gt;&lt;/i&gt;&lt;/span&gt;
-      &lt;input type="text" class="search form-control" placeholder="Filtre" /&gt;
-    &lt;/div&gt;
-&lt;/div&gt;</code></pre>
+</div>
+</div>
+</div>
+<p>:::::</p>
+</section>
+</section>
+<section id="contact" class="level1">
+<h1>Contact</h1>
+<p>Pour toute information : <a href="mailto:ssphub-contact@insee.fr">ssphub-contact@insee.fr</a></p>
+</section>
+<section id="autres-événements-du-réseau" class="level1">
+<h1>Autres événements du réseau</h1>
+<div id="listing-event-listing" class="quarto-listing quarto-listing-container-grid">
+<div class="listing-actions-group">
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filtre">
+    </div>
+</div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1781568000000" data-listing-file-modified-sort="1796831347237" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="511">
+<div class="g-col-1" data-index="0" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1781568000000" data-listing-file-modified-sort="1796832069792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="511">
 <a href="../../event/2026-06-jdos/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="https://inseefrlab.github.io/ssphub/pr-preview/pr-203/event/2026-06-jdos/jdos.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
+<h5 class="no-anchor card-title listing-title" data-anchor-id="autres-événements-du-réseau">
 Journées data science &amp; <em>open-source</em>
 </h5>
 <div class="listing-categories">
@@ -295,7 +254,7 @@ Journées data science &amp; <em>open-source</em>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="TExNJTJDU1NNJTIwQWdyaWN1bHR1cmU=" data-listing-date-sort="1776124800000" data-listing-file-modified-sort="1796831347237" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="250">
+<div class="g-col-1" data-index="1" data-categories="TExNJTJDU1NNJTIwQWdyaWN1bHR1cmU=" data-listing-date-sort="1776124800000" data-listing-file-modified-sort="1796832069792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="250">
 <a href="../../event/2026-04-ssm-agri/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -318,7 +277,7 @@ Génération de commentaire de graphiques : retour d’expérience sur les stati
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="ZXh0cmFjdGlvbiUyMGQnaW5mb3JtYXRpb24lMkNOTFAlMkNEQVJFUw==" data-listing-date-sort="1773792000000" data-listing-file-modified-sort="1796831347237" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
+<div class="g-col-1" data-index="2" data-categories="ZXh0cmFjdGlvbiUyMGQnaW5mb3JtYXRpb24lMkNOTFAlMkNEQVJFUw==" data-listing-date-sort="1773792000000" data-listing-file-modified-sort="1796832069792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
 <a href="../../event/2026-03-dares-conventions-collectives/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -343,7 +302,7 @@ Analyse textuelle de documents longs : cas des accords d’entreprise
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="Y2FydG9ncmFwaGllJTJDZXZlbnQ=" data-listing-date-sort="1768262400000" data-listing-file-modified-sort="1796831347237" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
+<div class="g-col-1" data-index="3" data-categories="Y2FydG9ncmFwaGllJTJDZXZlbnQ=" data-listing-date-sort="1768262400000" data-listing-file-modified-sort="1796832069792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
 <a href="../../event/2026-01-cartographia/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -366,7 +325,7 @@ Françoise Bahoken et Nicolas Lambert, présentation de leur livre Cartographia
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1796831347236" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="507">
+<div class="g-col-1" data-index="4" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1796832069791" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="506">
 <a href="../../event/2025-12-01-network-day/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -389,7 +348,7 @@ Troisième journée du SSPHub
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="UGFycXVldCUyQ2V2ZW50" data-listing-date-sort="1744812000000" data-listing-file-modified-sort="1796831347236" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
+<div class="g-col-1" data-index="5" data-categories="UGFycXVldCUyQ2V2ZW50" data-listing-date-sort="1744812000000" data-listing-file-modified-sort="1796832069791" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
 <a href="../../event/2025-04-16-Parquet/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -414,13 +373,13 @@ Atelier - Comment récupérer des données sous format Parquet ?
 </div>
 </div>
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
-<p>:::</p>
-<p>:::</p>
+</div>
+
+
 
 </section>
-</section>
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-event-listing"></div> ]]></description>
+ ]]></description>
   <category>network</category>
   <category>event</category>
   <guid>https://inseefrlab.github.io/ssphub/pr-preview/pr-203/event/2026-12-network-day/</guid>
@@ -838,7 +797,7 @@ font-style: inherit;">return</span> button</span>
 </section>
 <section id="inscription" class="level1">
 <h1>Inscription</h1>
-<p>👉️ Les inscriptions se font <a href="https://www.eventbrite.com/e/billets-3e-journee-du-reseau-des-data-scientists-1664052518879?aff=oddtdtcreator">ici</a>. 👈️ Possibilité de participer en présentiel et en ligne.</p>
+<p>👉️ Les inscriptions sont fermées. 👈️ Possibilité de participer en présentiel et en ligne.</p>
 </section>
 <section id="agenda" class="level1">
 <h1>Agenda</h1>

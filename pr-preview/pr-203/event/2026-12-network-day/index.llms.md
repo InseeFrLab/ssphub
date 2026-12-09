@@ -1581,85 +1581,19 @@ function createButton(slides, message="Télécharger les slides"){
   </p>`
   return button
 }
-``` -->
+```
 
+\`\`\`\`
+
+> **IMPORTANT:**
+
+:::::
 
 # Contact
 
-Pour toute information : [ssphub-contact@insee.fr](mailto:ssphub-contact@insee.fr)
-
-
+Pour toute information : <ssphub-contact@insee.fr>
 
 # Autres événements du réseau
-
-::: {#event-listing}
-:::
-
-
-
-
-:::{#quarto-navigation-envelope .hidden}
-[SSPHub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1zaWRlYmFyLXRpdGxl"}
-
-[SSPHub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXItdGl0bGU="}
-
-[Accueil]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6QWNjdWVpbA=="}
-
-[/index.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZGV4Lmh0bWw="}
-
-[Événements]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6w4l2w6luZW1lbnRz"}
-
-[/event.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2V2ZW50Lmh0bWw="}
-
-[Blog]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6QmxvZw=="}
-
-[/blog.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2Jsb2cuaHRtbA=="}
-
-[Projets]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UHJvamV0cw=="}
-
-[/project.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L3Byb2plY3QuaHRtbA=="}
-
-[Ressources utiles]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UmVzc291cmNlcyB1dGlsZXM="}
-
-[/course.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2NvdXJzZS5odG1s"}
-
-[À propos]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6w4AgcHJvcG9z"}
-
-[Newsletters]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TmV3c2xldHRlcnM="}
-
-[/infolettre/infolettre.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZm9sZXR0cmUvaW5mb2xldHRyZS5odG1s"}
-
-[Présentation du réseau]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6UHLDqXNlbnRhdGlvbiBkdSByw6lzZWF1"}
-
-[/about.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2Fib3V0Lmh0bWw="}
-
-[Manifeste du réseau]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TWFuaWZlc3RlIGR1IHLDqXNlYXU="}
-
-[/manifeste.html]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L21hbmlmZXN0ZS5odG1s"}
-
-[Le SSPCloud]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6TGUgU1NQQ2xvdWQ="}
-
-[https://datalab.sspcloud.fr/]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6aHR0cHM6Ly9kYXRhbGFiLnNzcGNsb3VkLmZyLw=="}
-
-[/index.xml]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6L2luZGV4LnhtbA=="}
-
-[https://github.com/InseeFrLab/ssphub]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWludC1uYXZiYXI6aHR0cHM6Ly9naXRodWIuY29tL0luc2VlRnJMYWIvc3NwaHVi"}
-:::
-
-
-:::{#quarto-listing-pipeline .hidden}
-[$e = mC^2$]{.hidden .quarto-markdown-envelope-contents render-id="cXVhcnRvLWVuYWJsZS1tYXRoLWlubGluZQ=="}
-
-
-:::{.hidden .quarto-markdown-envelope-contents render-id="cGlwZWxpbmUtbGlzdGluZy1ldmVudC1saXN0aW5n"}
-```{=html}
-<div class="listing-actions-group">
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filtre" />
-    </div>
-</div>
-```
 
 ![](../../event/2026-06-jdos/jdos.jpg)
 
@@ -1696,7 +1630,3 @@ Programme et modalités d’inscription à la 3e journée du réseau
 ##### Atelier - Comment récupérer des données sous format Parquet ?
 
 Le format `Parquet` est un format de données connaissant une popularité importante du fait de ses caractéristiques techniques (orientation colonne, compression…
-
-:::
-
-:::
