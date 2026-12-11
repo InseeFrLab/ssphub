@@ -1582,6 +1582,13 @@ createButton(
 
 ## COMPARIA : une cartographie des conversation du comparateur (PEReN)
 
+``` js
+createButton(
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_comparia_peren.pdf",
+  "Télécharger les slides"
+)
+```
+
 ## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)
 
 ``` yaml
@@ -2197,7 +2204,7 @@ Les salaires dans la fonction publique territoriale en 2024
 
 ``` js
 createButton(
-  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf",
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_6_data_eng_vraie_vie.pdf",
   "Télécharger les slides"
 )
 ```

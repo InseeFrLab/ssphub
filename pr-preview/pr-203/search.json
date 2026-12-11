@@ -1467,14 +1467,14 @@
     "href": "event/2026-12-network-day/index.html#comparia-une-cartographie-des-conversation-du-comparateur-peren",
     "title": "Quatrième journée du SSPHub",
     "section": "COMPARIA : une cartographie des conversation du comparateur (PEReN)",
-    "text": "COMPARIA : une cartographie des conversation du comparateur (PEReN)"
+    "text": "COMPARIA : une cartographie des conversation du comparateur (PEReN)\n\n\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_comparia_peren.pdf\",\n  \"Télécharger les slides\"\n)"
   },
   {
     "objectID": "event/2026-12-network-day/index.html#le-data-engineer-en-conditions-réelles-dompter-un-pipeline-de-production-statistique-insee",
     "href": "event/2026-12-network-day/index.html#le-data-engineer-en-conditions-réelles-dompter-un-pipeline-de-production-statistique-insee",
     "title": "Quatrième journée du SSPHub",
     "section": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)",
-    "text": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)\n\n\n\n\n\n\nSource : https://linogaliana.github.io/ssphub-prez-journee-2026/\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf\",\n  \"Télécharger les slides\"\n)\n\n\n\n\n\n\n\nfunction createButton(slides, message=\"Télécharger les slides\"){\n  const button = html`\n  &lt;p class=\"text-center\"&gt;\n    &lt;a class=\"btn btn-primary btn-lg cv-download\" href=\"${slides}\" target=\"_blank\"&gt;\n      &lt;i class=\"fa-solid fa-file-arrow-down\"&gt;&lt;/i&gt;&ensp;${message}\n    &lt;/a&gt;\n  &lt;/p&gt;`\n  return button\n}"
+    "text": "Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)\n\n\n\n\n\n\nSource : https://linogaliana.github.io/ssphub-prez-journee-2026/\n\ncreateButton(\n  \"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_6_data_eng_vraie_vie.pdf\",\n  \"Télécharger les slides\"\n)\n\n\n\n\n\n\n\nfunction createButton(slides, message=\"Télécharger les slides\"){\n  const button = html`\n  &lt;p class=\"text-center\"&gt;\n    &lt;a class=\"btn btn-primary btn-lg cv-download\" href=\"${slides}\" target=\"_blank\"&gt;\n      &lt;i class=\"fa-solid fa-file-arrow-down\"&gt;&lt;/i&gt;&ensp;${message}\n    &lt;/a&gt;\n  &lt;/p&gt;`\n  return button\n}"
   },
   {
     "objectID": "event/presentation-de-gridviz-par-julien-gaffuri/index.html",
