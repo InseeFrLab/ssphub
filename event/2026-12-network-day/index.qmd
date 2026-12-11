@@ -71,15 +71,14 @@ L'agenda de la journée est le suivant :
 
 {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/0_intro.mp4 >}}
 
-<!--
+
 ```{ojs}
 createButton(
-  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/0_general.pdf",
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_0_intro.pdf",
   "Télécharger les slides"
 )
 ```
 
--->
 
 ## Générer de la donnée synthétique textuelle pour la codification automatique (Insee)
 
@@ -102,8 +101,9 @@ createButton(
 Pas de replay - la vidéo a sauté 😅
 
 
-<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://grasclement.github.io/diapos/ssp-hub-2026/?view=print#/title-slide"></iframe></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://grasclement.github.io/diapos/ssp-hub-2026/"></iframe></div>
 
+*Source :* <https://grasclement.github.io/diapos/ssp-hub-2026/>
 
 ```{ojs}
 createButton(
