@@ -147,17 +147,19 @@ createButton(
 
 {{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/5_comparia_peren.mp4 >}} 
 
-<!-- 
-<div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/"></iframe></div>
+
+```{=html}
+<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_comparia_peren.pdf" width="100%" height="600px"></iframe>
+```
 
 
 ```{ojs}
 createButton(
-  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/5_TorchTextClassifier_Insee.pdf",
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_comparia_peren.pdf",
   "Télécharger les slides"
 )
 ```
- -->
+
 
 
 ## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee) 
@@ -170,7 +172,7 @@ createButton(
 
 ```{ojs}
 createButton(
-  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf",
+  "https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_6_data_eng_vraie_vie.pdf",
   "Télécharger les slides"
 )
 ```
