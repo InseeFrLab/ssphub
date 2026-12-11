@@ -227,6 +227,7 @@ createButton(
 </section>
 <section id="le-data-engineer-en-conditions-réelles-dompter-un-pipeline-de-production-statistique-insee" class="level2">
 <h2 class="anchored" data-anchor-id="le-data-engineer-en-conditions-réelles-dompter-un-pipeline-de-production-statistique-insee">Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee)</h2>
+<div class="quarto-video"><video id="video_shortcode_videojs_video7" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/6_data_eng_vraie_vie.mp4"></video></div>
 <div class="code-copy-outer-scaffold"><div id="cb1" class="sourceCode" style="background: #f1f3f5;">
 <pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code></pre>
 <iframe class="sourceCode yaml code-with-copy" src="https://linogaliana.github.io/ssphub-prez-journee-2026/#/title-slide">
@@ -234,18 +235,18 @@ createButton(
 </div></div>
 <p><em>Source :</em> <a href="https://linogaliana.github.io/ssphub-prez-journee-2026/" class="uri">https://linogaliana.github.io/ssphub-prez-journee-2026/</a></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="169" data-source-offset="0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 168;"><span id="cb4-169"><span class="fu" style="color: #4758AB;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="171" data-source-offset="0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 170;"><span id="cb4-171"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">createButton</span>(</span>
-<span id="cb4-170">  <span class="st" style="color: #20794D;
+<span id="cb4-172">  <span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_data_eng_vraie_vie.pdf"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb4-171">  <span class="st" style="color: #20794D;
+<span id="cb4-173">  <span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Télécharger les slides"</span></span>
-<span id="cb4-172">)</span></code></pre></div></div>
+<span id="cb4-174">)</span></code></pre></div></div>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-7" data-nodetype="expression">
 
@@ -253,7 +254,7 @@ font-style: inherit;">"Télécharger les slides"</span></span>
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="177" data-source-offset="0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 176;"><span id="cb5-177"><span class="kw" style="color: #003B4F;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="179" data-source-offset="0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 178;"><span id="cb5-179"><span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">function</span> <span class="fu" style="color: #4758AB;
@@ -265,7 +266,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Télécharger les slides"</span>){</span>
-<span id="cb5-178">  <span class="kw" style="color: #003B4F;
+<span id="cb5-180">  <span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">const</span> button <span class="op" style="color: #5E5E5E;
@@ -275,10 +276,10 @@ background-color: null;
 font-style: inherit;">html</span><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">`</span></span>
-<span id="cb5-179"><span class="vs" style="color: #20794D;
+<span id="cb5-181"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">  &lt;p class="text-center"&gt;</span></span>
-<span id="cb5-180"><span class="vs" style="color: #20794D;
+<span id="cb5-182"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">    &lt;a class="btn btn-primary btn-lg cv-download" href="</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -287,24 +288,24 @@ background-color: null;
 font-style: inherit;">}</span><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">" target="_blank"&gt;</span></span>
-<span id="cb5-181"><span class="vs" style="color: #20794D;
+<span id="cb5-183"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">      &lt;i class="fa-solid fa-file-arrow-down"&gt;&lt;/i&gt;&amp;ensp;</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">${</span>message<span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">}</span></span>
-<span id="cb5-182"><span class="vs" style="color: #20794D;
+<span id="cb5-184"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">    &lt;/a&gt;</span></span>
-<span id="cb5-183"><span class="vs" style="color: #20794D;
+<span id="cb5-185"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">  &lt;/p&gt;`</span></span>
-<span id="cb5-184">  <span class="cf" style="color: #003B4F;
+<span id="cb5-186">  <span class="cf" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">return</span> button</span>
-<span id="cb5-185">}</span></code></pre></div></div>
+<span id="cb5-187">}</span></code></pre></div></div>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-8" data-nodetype="declaration">
 
@@ -327,7 +328,7 @@ font-style: inherit;">return</span> button</span>
     </div>
 </div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1781568000000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="511">
+<div class="g-col-1" data-index="0" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1781568000000" data-listing-file-modified-sort="1796985075686" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="511">
 <a href="../../event/2026-06-jdos/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -350,7 +351,7 @@ Journées data science &amp; <em>open-source</em>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="TExNJTJDU1NNJTIwQWdyaWN1bHR1cmU=" data-listing-date-sort="1776124800000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="250">
+<div class="g-col-1" data-index="1" data-categories="TExNJTJDU1NNJTIwQWdyaWN1bHR1cmU=" data-listing-date-sort="1776124800000" data-listing-file-modified-sort="1796985075686" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="250">
 <a href="../../event/2026-04-ssm-agri/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -373,7 +374,7 @@ Génération de commentaire de graphiques : retour d’expérience sur les stati
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="ZXh0cmFjdGlvbiUyMGQnaW5mb3JtYXRpb24lMkNOTFAlMkNEQVJFUw==" data-listing-date-sort="1773792000000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
+<div class="g-col-1" data-index="2" data-categories="ZXh0cmFjdGlvbiUyMGQnaW5mb3JtYXRpb24lMkNOTFAlMkNEQVJFUw==" data-listing-date-sort="1773792000000" data-listing-file-modified-sort="1796985075686" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
 <a href="../../event/2026-03-dares-conventions-collectives/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -398,7 +399,7 @@ Analyse textuelle de documents longs : cas des accords d’entreprise
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="Y2FydG9ncmFwaGllJTJDZXZlbnQ=" data-listing-date-sort="1768262400000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
+<div class="g-col-1" data-index="3" data-categories="Y2FydG9ncmFwaGllJTJDZXZlbnQ=" data-listing-date-sort="1768262400000" data-listing-file-modified-sort="1796985075686" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="74">
 <a href="../../event/2026-01-cartographia/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -421,7 +422,7 @@ Françoise Bahoken et Nicolas Lambert, présentation de leur livre Cartographia
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="506">
+<div class="g-col-1" data-index="4" data-categories="bmV0d29yayUyQ2V2ZW50" data-listing-date-sort="1764547200000" data-listing-file-modified-sort="1796985075686" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="506">
 <a href="../../event/2025-12-01-network-day/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -444,7 +445,7 @@ Troisième journée du SSPHub
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="UGFycXVldCUyQ2V2ZW50" data-listing-date-sort="1744812000000" data-listing-file-modified-sort="1796908163182" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
+<div class="g-col-1" data-index="5" data-categories="UGFycXVldCUyQ2V2ZW50" data-listing-date-sort="1744812000000" data-listing-file-modified-sort="1796985075685" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
 <a href="../../event/2025-04-16-Parquet/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
