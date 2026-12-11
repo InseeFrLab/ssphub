@@ -162,6 +162,8 @@ createButton(
 
 ## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee) 
 
+{{< video https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/6_data_eng_vraie_vie.mp4 >}} 
+
 <div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><iframe class="sourceCode yaml code-with-copy" src="https://linogaliana.github.io/ssphub-prez-journee-2026/#/title-slide"></iframe></div>
 
 *Source :* <https://linogaliana.github.io/ssphub-prez-journee-2026/>
