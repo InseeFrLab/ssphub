@@ -89,7 +89,7 @@ jobs:
 
       - name: Comment PR (deployed)
         if: steps.meta.outputs.preview_action == 'deploy'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: pr-preview
           number: ${{ steps.meta.outputs.number }} # required: set the PR explicitly
@@ -99,7 +99,7 @@ jobs:
 
       - name: Comment PR (removed)
         if: steps.meta.outputs.preview_action == 'remove'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: pr-preview
           number: ${{ steps.meta.outputs.number }}
